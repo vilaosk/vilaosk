@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>محمد عبدالله - رابط السيرة</title>
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0a0a0a 0%, #161616 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+            background: rgba(18, 18, 18, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 48px 48px 32px 32px;
+            padding: 40px 24px;
+            box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .avatar {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .avatar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 255, 255, 0.15);
+            object-fit: cover;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+        }
+
+        .username {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .bio {
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 36px;
+            padding: 0 12px;
+            line-height: 1.6;
+        }
+
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(4px);
+            padding: 16px 24px;
+            border-radius: 100px;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            font-size: 17px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: all 0.25s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            gap: 12px;
+        }
+
+        .link-item i {
+            font-size: 24px;
+            width: 28px;
+            text-align: center;
+        }
+
+        /* ألوان الأيقونات */
+        .fa-instagram { color: #d62976; }
+        .fa-discord { color: #5865F2; }
+        .fa-tiktok { color: #00f2ea; }
+        .fa-youtube { color: #FF0000; }
+        .fa-globe { color: #8a8a8a; } /* لأيقونة كيك */
+
+        .link-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: scale(1.02);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 32px;
+            color: rgba(255,255,255,0.35);
+            font-size: 13px;
+        }
+        .footer-note a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 32px 20px; }
+            .username { font-size: 24px; }
+            .link-item { padding: 14px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- الصورة الشخصية (الرابط الذي أرسلته) -->
+        <div class="avatar">
+            <img src="https://cdn.discordapp.com/attachments/1260678251399872625/1471616779519266877/017427e26e3e5ef9a539dcb9a776f682.png?ex=698f956d&is=698e43ed&hm=03ea2b7712b54f887f6485d41a1f51a5f9b3a48211301cc3c33c249ab4c77c2b&" alt="صورة محمد عبدالله">
+        </div>
+
+        <!-- الاسم والوصف كما طلبت -->
+        <h1 class="username">محمد عبدالله</h1>
+        <div class="bio">
+            صانع محتوى وستريمر / يسعدني دعمكم <br>
+            جميع روابطي الاجتماعية هنا ⬇️
+        </div>
+
+        <!-- قائمة الروابط: إنستقرام، ديسكورد، تيك توك، يوتيوب، كيك -->
+        <div class="links-list">
+            <!-- إنستقرام -->
+            <a href="https://instagram.com/its_vilaosk" target="_blank" rel="noopener noreferrer" class="link-item">
+                <i class="fab fa-instagram"></i> 
+                انستقرام @its_vilaosk
+            </a>
+            <!-- ديسكورد (رابط السيرفر) -->
+            <a href="https://discord.gg/HQXUq6WKcp" target="_blank" rel="noopener noreferrer" class="link-item">
+                <i class="fab fa-discord"></i> 
+                ديسكورد - انضم للسيرفر
+            </a>
+            <!-- تيك توك -->
+            <a href="https://tiktok.com/@vilaosk" target="_blank" rel="noopener noreferrer" class="link-item">
+                <i class="fab fa-tiktok"></i> 
+                تيك توك @vilaosk
+            </a>
+            <!-- يوتيوب -->
+            <a href="https://youtube.com/@vilaosk_0?si=jkJkQwyB1pLsJLlr" target="_blank" rel="noopener noreferrer" class="link-item">
+                <i class="fab fa-youtube"></i> 
+                يوتيوب - اشترك الآن
+            </a>
+            <!-- كيك (Kick) -->
+            <a href="https://kick.com/vilaosk" target="_blank" rel="noopener noreferrer" class="link-item">
+                <i class="fas fa-globe"></i> 
+                كيك - تابعني على Kick
+            </a>
+        </div>
+
+        <!-- النص السفلي كما طلبت -->
+        <div class="footer-note">
+            <a href="https://kick.com/vilaosk" target="_blank">@vilaosk</a> • كل الروابط في مكان واحد
+        </div>
+    </div>
+</body>
+</html>
